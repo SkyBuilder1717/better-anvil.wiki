@@ -23,7 +23,7 @@ And last thing is this a field fo text, this field is feature to rename your too
 
 ![image](https://github.com/user-attachments/assets/7473cdcb-2b38-49c5-8f12-1c5171d63626)
 
-↓↓↓_This is names of every slot in Anvil Interface_↓↓↓
+↓↓↓ _This is names of every slot in Anvil Interface_ ↓↓↓
 
 ![minetest_og19feJxRK](https://github.com/user-attachments/assets/8ceb5f55-c8dd-4270-9f24-c1b2a1e5f643)
 
