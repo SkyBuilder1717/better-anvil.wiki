@@ -29,5 +29,15 @@ And last thing is this a field fo text, this field is feature to rename your too
 
 # Tool Repair
 To repair your tool, you must to put in _Input_ slot an some broken tool.
+Like that:
+
+![image](https://github.com/user-attachments/assets/d4bec89f-166c-447c-ba8d-f3b7804c19ef)
+
+
+
 Then, you must to put another tool in _Modifier_ slot that same (_ID name_) how broken tool in _Input_ slot, but tool in _Modifier_ slot must to be some more broken than tool in _Input_ slot. And press the _UPDATE_ button to update interface!
+
+![image](https://github.com/user-attachments/assets/2bfd5615-259e-48c6-8c32-cc20c7303200)
+
+
 So you can take that tool from _Output_ slot!
